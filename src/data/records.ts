@@ -1,0 +1,107 @@
+import type { PatientRecord } from "../types/hospital";
+
+export const RECORDS: Record<string, PatientRecord> = {
+  admission: {
+    id: "admission",
+    heading: "Mercy General Hospital",
+    sub: "Admission Register — Ward 13",
+    ref: "No. 13-0417",
+    date: "14 November 1897",
+    lines: [
+      { k: "Patient", v: "name illegible — female, about 24 years" },
+      { k: "Admitted", v: "14 November 1897, 02:40" },
+      {
+        k: "Complaint",
+        v: "“She wakes before the monitor is switched on. She says it is calling her by name.”",
+      },
+      { k: "Transfer", v: "Isolation, by order of Dr. A. Hale" },
+      {
+        k: "Remarks",
+        v: "The night sister reports that the bed is occupied every morning by someone who is not on the list.",
+      },
+    ],
+    stamp: "Not discharged",
+  },
+  monitoring: {
+    id: "monitoring",
+    heading: "Mercy General Hospital",
+    sub: "Monitoring Room — Instructions for the Night Staff",
+    ref: "Notice 9",
+    date: "3 March 1961",
+    lines: [
+      { v: "The trace on the cardiac monitor is not a fault." },
+      { v: "It is not connected to any bed." },
+      { v: "Do not switch it off. Do not answer it." },
+      {
+        v: "If the rate rises above one hundred and fifty, leave the room and do not look at the screen.",
+      },
+      { k: "Signed", v: "Dr. A. Hale" },
+    ],
+    stamp: "Ward 13",
+  },
+  orders: {
+    id: "orders",
+    heading: "Mercy General Hospital",
+    sub: "Night Sister — Standing Orders",
+    ref: "Ward 13",
+    date: "Undated",
+    lines: [
+      { v: "Rounds are made every hour, on the hour." },
+      {
+        v: "If you meet the night sister in the corridor, stand aside and do not speak to her.",
+      },
+      { v: "She is looking for bed thirteen." },
+      { v: "She has been looking for it since 1897." },
+      { v: "If the lights fail, do not move until they return." },
+    ],
+    stamp: "Night staff only",
+  },
+  observation: {
+    id: "observation",
+    heading: "Mercy General Hospital",
+    sub: "Isolation Room — Observation Log",
+    ref: "Room 13",
+    date: "13–14 November 1897",
+    lines: [
+      { k: "03:40", v: "The patient is standing at the window." },
+      { k: "04:10", v: "She has not moved." },
+      { k: "04:40", v: "The door is locked. I did not lock it." },
+      { k: "05:13", v: "Someone is knocking from the outside." },
+      { k: "05:13", v: "Someone is knocking from the inside." },
+    ],
+    stamp: "Confidential",
+  },
+  patient13: {
+    id: "patient13",
+    heading: "Mercy General Hospital",
+    sub: "Case File — Patient 13",
+    ref: "No. 13-0013",
+    date: "13 November 1897",
+    lines: [
+      { k: "Name", v: "not given" },
+      { k: "Admitted", v: "13 November 1897" },
+      { k: "Procedure", v: "The operation was a success." },
+      { k: "Outcome", v: "The patient was not." },
+      { k: "Discharge", v: "none" },
+      { v: "She was locked in from the outside.", hand: true },
+      { v: "The door was opened this morning. The room was empty.", hand: true },
+    ],
+    stamp: "No discharge",
+  },
+  surgery: {
+    id: "surgery",
+    heading: "Mercy General Hospital",
+    sub: "Operating Theatre — Surgery Log",
+    ref: "Theatre 1",
+    date: "13 November 1897",
+    lines: [
+      { k: "Time", v: "03:13" },
+      { k: "Surgeon", v: "Dr. A. Hale" },
+      { k: "Patient", v: "13" },
+      { k: "Outcome", v: "The patient did not survive." },
+      { v: "The light would not turn off.", hand: true },
+      { v: "The light has never turned off.", hand: true },
+    ],
+    stamp: "Theatre 1",
+  },
+};
